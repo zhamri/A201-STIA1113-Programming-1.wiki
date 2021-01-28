@@ -31,7 +31,7 @@ Your application should also fulfil the following requirements.
 
 ## Example of the output
 
-```java
+```
 ************************************************************************
                     Welcome to Golf Scoring System     
 ************************************************************************
