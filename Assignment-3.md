@@ -8,9 +8,9 @@ Car loan calculator is a tool to calculate a monthly payment based on:
 
 Below are the examples of the input and output:
 
-![input](images/Example_Input.png)
+![Example Input](https://github.com/zhamri/A201-STIA1113-Programming-1/blob/main/images/Example_Input.png)
 
-![Output](images/Example_Output.png)
+![Example Output](https://github.com/zhamri/A201-STIA1113-Programming-1/blob/main/images/Example_Output.png)
 
 For more information, you can click the following link:
 https://www.calculator.com.my/car-loan
