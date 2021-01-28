@@ -21,12 +21,12 @@ Welcome MagicCopy Sdn. Bhd.
 
 Enter pay code: 1
 Enter the number of workers: 2
-Salary is RM4000.00
+Salary is RM4000.00 
 
 Enter pay code: 2
 Enter the number of workers: 2
 Enter the number of hours worked: 50
-Salary is RM2400.00
+Salary is RM3300.00 
 
 Enter pay code: 4
 Invalid code!
@@ -37,11 +37,11 @@ The monthly salary has been calculated!
 Enter pay code: 3
 Enter the number of workers: 1
 Enter the amount of weekly sales: 10000
-Salary is RM1050.00
+Salary is RM1050.00 
 
 Enter pay code: -1
 -------------------------------------------
-Total Salaries need to be paid = RM7450.00
+Total Salaries need to be paid = RM8350.00 
 -------------------------------------------
 Thank You MagicCopy Sdn. Bhd.
 ```
